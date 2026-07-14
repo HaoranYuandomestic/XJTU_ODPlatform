@@ -1,0 +1,64 @@
+﻿[32m2026-07-14 10:43:27[0m [32m[INFO    ][0m [36mlogging_utils.py         [0m:[34m54  [0m [32m│ ============================================================[0m
+[32m2026-07-14 10:43:27[0m [32m[INFO    ][0m [36mlogging_utils.py         [0m:[34m55  [0m [32m│ 日志系统初始化完成[0m
+[32m2026-07-14 10:43:27[0m [32m[INFO    ][0m [36mlogging_utils.py         [0m:[34m56  [0m [32m│ 运行环境: Windows 11[0m
+[32m2026-07-14 10:43:27[0m [32m[INFO    ][0m [36mlogging_utils.py         [0m:[34m57  [0m [32m│ 阶段类型: init_project[0m
+[32m2026-07-14 10:43:27[0m [32m[INFO    ][0m [36mlogging_utils.py         [0m:[34m58  [0m [32m│ 日志文件: D:\桌面\YOLO\XJTU-ODPlatform\apps\platform\logging\init_project\init-project_20260714-104327-74743.log[0m
+[32m2026-07-14 10:43:27[0m [32m[INFO    ][0m [36mlogging_utils.py         [0m:[34m59  [0m [32m│ 日志级别: INFO[0m
+[32m2026-07-14 10:43:27[0m [32m[INFO    ][0m [36mlogging_utils.py         [0m:[34m60  [0m [32m│ 模型名称: 无[0m
+[32m2026-07-14 10:43:27[0m [32m[INFO    ][0m [36mlogging_utils.py         [0m:[34m61  [0m [32m│ ============================================================[0m
+[32m2026-07-14 10:43:27[0m [32m[INFO    ][0m [36minit_project.py          [0m:[34m40  [0m [32m│ ========================开始初始化项目核心目录=========================[0m
+[32m2026-07-14 10:43:27[0m [32m[INFO    ][0m [36minit_project.py          [0m:[34m41  [0m [32m│ 项目核心目录为: D:\桌面\YOLO\XJTU-ODPlatform[0m
+[32m2026-07-14 10:43:29[0m [32m[INFO    ][0m [36msystem_utils.py          [0m:[34m65  [0m [32m│ ===========================运行环境概览===========================[0m
+[32m2026-07-14 10:43:29[0m [32m[INFO    ][0m [36msystem_utils.py          [0m:[34m67  [0m [32m│ ----------------------------系统信息----------------------------[0m
+[32m2026-07-14 10:43:29[0m [32m[INFO    ][0m [36msystem_utils.py          [0m:[34m69  [0m [32m│   操作系统        : Windows 11 (AMD64)[0m
+[32m2026-07-14 10:43:29[0m [32m[INFO    ][0m [36msystem_utils.py          [0m:[34m69  [0m [32m│   主机名          : skyblue[0m
+[32m2026-07-14 10:43:29[0m [32m[INFO    ][0m [36msystem_utils.py          [0m:[34m69  [0m [32m│   Python版本      : 3.13.12[0m
+[32m2026-07-14 10:43:29[0m [32m[INFO    ][0m [36msystem_utils.py          [0m:[34m69  [0m [32m│   PyTorch版本     : 2.10.0+cu130[0m
+[32m2026-07-14 10:43:29[0m [32m[INFO    ][0m [36msystem_utils.py          [0m:[34m69  [0m [32m│   Ultralytics版本 : 8.4.47[0m
+[32m2026-07-14 10:43:29[0m [32m[INFO    ][0m [36msystem_utils.py          [0m:[34m69  [0m [32m│   当前时间        : 2026-07-14 10:43:29[0m
+[32m2026-07-14 10:43:29[0m [32m[INFO    ][0m [36msystem_utils.py          [0m:[34m67  [0m [32m│ ---------------------------CPU信息----------------------------[0m
+[32m2026-07-14 10:43:29[0m [32m[INFO    ][0m [36msystem_utils.py          [0m:[34m69  [0m [32m│   CPU型号         : Intel64 Family 6 Model 183 Stepping 1, GenuineIntel[0m
+[32m2026-07-14 10:43:29[0m [32m[INFO    ][0m [36msystem_utils.py          [0m:[34m69  [0m [32m│   核心数          : 32[0m
+[32m2026-07-14 10:43:29[0m [32m[INFO    ][0m [36msystem_utils.py          [0m:[34m67  [0m [32m│ ----------------------------内存信息----------------------------[0m
+[32m2026-07-14 10:43:29[0m [32m[INFO    ][0m [36msystem_utils.py          [0m:[34m69  [0m [32m│   总内存          : 15.75 GB[0m
+[32m2026-07-14 10:43:29[0m [32m[INFO    ][0m [36msystem_utils.py          [0m:[34m69  [0m [32m│   可用内存        : 1.80 GB[0m
+[32m2026-07-14 10:43:29[0m [32m[INFO    ][0m [36msystem_utils.py          [0m:[34m69  [0m [32m│   使用率          : 88.6%[0m
+[32m2026-07-14 10:43:29[0m [32m[INFO    ][0m [36msystem_utils.py          [0m:[34m67  [0m [32m│ ---------------------------GPU信息----------------------------[0m
+[32m2026-07-14 10:43:29[0m [32m[INFO    ][0m [36msystem_utils.py          [0m:[34m69  [0m [32m│   CUDA可用        : True[0m
+[32m2026-07-14 10:43:29[0m [32m[INFO    ][0m [36msystem_utils.py          [0m:[34m69  [0m [32m│   GPU数量         : 1[0m
+[32m2026-07-14 10:43:29[0m [32m[INFO    ][0m [36msystem_utils.py          [0m:[34m69  [0m [32m│   GPU_0           : NVIDIA GeForce RTX 4060 Laptop GPU[0m
+[32m2026-07-14 10:43:29[0m [32m[INFO    ][0m [36msystem_utils.py          [0m:[34m69  [0m [32m│   GPU_0_显存      : 8.00 GB[0m
+[32m2026-07-14 10:43:29[0m [32m[INFO    ][0m [36minit_project.py          [0m:[34m44  [0m [32m│ ========================检查并创建项目核心目录=========================[0m
+[32m2026-07-14 10:43:29[0m [32m[INFO    ][0m [36minit_project.py          [0m:[34m51  [0m [32m│ 目录已存在: data[0m
+[32m2026-07-14 10:43:29[0m [32m[INFO    ][0m [36minit_project.py          [0m:[34m51  [0m [32m│ 目录已存在: runs[0m
+[32m2026-07-14 10:43:29[0m [32m[INFO    ][0m [36minit_project.py          [0m:[34m51  [0m [32m│ 目录已存在: models[0m
+[32m2026-07-14 10:43:29[0m [32m[INFO    ][0m [36minit_project.py          [0m:[34m51  [0m [32m│ 目录已存在: models\pretrained[0m
+[32m2026-07-14 10:43:29[0m [32m[INFO    ][0m [36minit_project.py          [0m:[34m51  [0m [32m│ 目录已存在: models\trained[0m
+[32m2026-07-14 10:43:29[0m [32m[INFO    ][0m [36minit_project.py          [0m:[34m51  [0m [32m│ 目录已存在: data\raw[0m
+[32m2026-07-14 10:43:29[0m [32m[INFO    ][0m [36minit_project.py          [0m:[34m51  [0m [32m│ 目录已存在: data\processed[0m
+[32m2026-07-14 10:43:29[0m [32m[INFO    ][0m [36minit_project.py          [0m:[34m51  [0m [32m│ 目录已存在: apps\platform\configs[0m
+[32m2026-07-14 10:43:29[0m [32m[INFO    ][0m [36minit_project.py          [0m:[34m51  [0m [32m│ 目录已存在: apps\platform\logging[0m
+[32m2026-07-14 10:43:29[0m [32m[INFO    ][0m [36minit_project.py          [0m:[34m51  [0m [32m│ 目录已存在: apps\platform\tests[0m
+[32m2026-07-14 10:43:29[0m [32m[INFO    ][0m [36minit_project.py          [0m:[34m51  [0m [32m│ 目录已存在: scripts[0m
+[32m2026-07-14 10:43:29[0m [32m[INFO    ][0m [36minit_project.py          [0m:[34m51  [0m [32m│ 目录已存在: docs[0m
+[33m2026-07-14 10:43:29[0m [33m[WARNING ][0m [36minit_project.py          [0m:[34m31  [0m [33m│ 原始数据集根目录为空: D:\桌面\YOLO\XJTU-ODPlatform\data\raw[0m
+[32m2026-07-14 10:43:29[0m [32m[INFO    ][0m [36minit_project.py          [0m:[34m62  [0m [32m│ ==========================项目初始化汇总===========================[0m
+[32m2026-07-14 10:43:29[0m [32m[INFO    ][0m [36minit_project.py          [0m:[34m64  [0m [32m│ 目录                                   状态[0m
+[32m2026-07-14 10:43:29[0m [32m[INFO    ][0m [36minit_project.py          [0m:[34m65  [0m [32m│ -------------------------------------------[0m
+[32m2026-07-14 10:43:29[0m [32m[INFO    ][0m [36minit_project.py          [0m:[34m69  [0m [32m│ data                                 已存在[0m
+[32m2026-07-14 10:43:29[0m [32m[INFO    ][0m [36minit_project.py          [0m:[34m69  [0m [32m│ runs                                 已存在[0m
+[32m2026-07-14 10:43:29[0m [32m[INFO    ][0m [36minit_project.py          [0m:[34m69  [0m [32m│ models                               已存在[0m
+[32m2026-07-14 10:43:29[0m [32m[INFO    ][0m [36minit_project.py          [0m:[34m69  [0m [32m│ models\pretrained                    已存在[0m
+[32m2026-07-14 10:43:29[0m [32m[INFO    ][0m [36minit_project.py          [0m:[34m69  [0m [32m│ models\trained                       已存在[0m
+[32m2026-07-14 10:43:29[0m [32m[INFO    ][0m [36minit_project.py          [0m:[34m69  [0m [32m│ data\raw                             已存在[0m
+[32m2026-07-14 10:43:29[0m [32m[INFO    ][0m [36minit_project.py          [0m:[34m69  [0m [32m│ data\processed                       已存在[0m
+[32m2026-07-14 10:43:29[0m [32m[INFO    ][0m [36minit_project.py          [0m:[34m69  [0m [32m│ apps\platform\configs                已存在[0m
+[32m2026-07-14 10:43:29[0m [32m[INFO    ][0m [36minit_project.py          [0m:[34m69  [0m [32m│ apps\platform\logging                已存在[0m
+[32m2026-07-14 10:43:29[0m [32m[INFO    ][0m [36minit_project.py          [0m:[34m69  [0m [32m│ apps\platform\tests                  已存在[0m
+[32m2026-07-14 10:43:29[0m [32m[INFO    ][0m [36minit_project.py          [0m:[34m69  [0m [32m│ scripts                              已存在[0m
+[32m2026-07-14 10:43:29[0m [32m[INFO    ][0m [36minit_project.py          [0m:[34m69  [0m [32m│ docs                                 已存在[0m
+[32m2026-07-14 10:43:29[0m [32m[INFO    ][0m [36minit_project.py          [0m:[34m70  [0m [32m│ 原始数据目录状态:[0m
+[32m2026-07-14 10:43:29[0m [32m[INFO    ][0m [36minit_project.py          [0m:[34m72  [0m [32m│   - data\raw 为空 → 请放入至少一个数据集[0m
+[32m2026-07-14 10:43:29[0m [32m[INFO    ][0m [36minit_project.py          [0m:[34m73  [0m [32m│ ==========================项目初始化完毕===========================[0m
+[32m2026-07-14 10:43:29[0m [32m[INFO    ][0m [36minit_project.py          [0m:[34m74  [0m [32m│ 下一步：把数据集放到 data/raw/ 下，然后运行数据转换脚本[0m
+[32m2026-07-14 10:43:29[0m [32m[INFO    ][0m [36mperformance_utils.py     [0m:[34m73  [0m [32m│ 性能报告: '项目初始化' 执行 1 次，耗时: 1.93 秒[0m

@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "od-platform"
+version = "0.1.0"
+description = "Object detection training and inference platform"
+requires-python = ">=3.10"
+dependencies = ["colorlog>=6.8"]
+dependencies = [
+    "ultralytics>=8.3",
+    "PyYAML>=6.0",
+    "pydantic>=2.0",
+    "opencv-python>=4.8",
+]
+
+[project.scripts]
+odplatform = "od_platform.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

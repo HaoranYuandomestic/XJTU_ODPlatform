@@ -1,0 +1,14 @@
+﻿============================= test session starts =============================
+platform win32 -- Python 3.13.12, pytest-8.3.3, pluggy-1.6.0 -- D:\Anaconda\envs\pytorch\python.exe
+cachedir: .pytest_cache
+rootdir: D:\桌面\YOLO\XJTU-ODPlatform
+configfile: pyproject.toml
+testpaths: apps/platform/tests, tests
+plugins: anyio-4.12.1
+collecting ... collected 3 items
+
+apps/platform/tests/test_common_tools.py::test_marker_root_and_directory_contract PASSED [ 33%]
+apps/platform/tests/test_common_tools.py::test_cjk_width_and_table_alignment PASSED [ 66%]
+apps/platform/tests/test_common_tools.py::test_time_it_preserves_metadata_and_logs PASSED [100%]
+
+============================== 3 passed in 0.03s ==============================

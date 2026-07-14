@@ -1,0 +1,12 @@
+﻿b199669 chore: initial commit with .gitignore + .odp-workspace marker
+237c72e feat: establish platform package and shared tool config
+72619f6 feat(common): add paths.py with marker-file ROOT_DIR + APP_DIR
+015c88b feat(common): add logging_utils.py with colored console + file output
+38fe239 feat(cli): add logger-backed init_project bootstrap
+635d1ba docs: preserve platform structure placeholders
+87d4d8d feat(common): add performance_utils.py with time_it decorator
+94d7daf feat(common): complete CJK, system and performance utilities
+368ffdb feat(cli): assemble production project initializer
+34555d6 feat(platform): add hatchling package and odp-init entry point
+25a623d docs: add architecture placeholders and ADR-001
+05db8ba (HEAD -> master) test: verify marker lookup from nested paths

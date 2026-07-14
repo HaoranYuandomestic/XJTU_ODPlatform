@@ -1,0 +1,8 @@
+﻿python.exe : 2026-07-14 09:18:00,778 - __main__ - INFO - 性能报告: '测试睡眠 0.1 秒' 执行 1 次，耗时: 100.392 毫秒
+At line:2 char:135
++ ... NG='utf-8'; & 'D:\Anaconda\envs\pytorch\python.exe' 'D:\桌面\YOLO\XJTU- ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (2026-07-14 09:1...，耗时: 100.392 毫秒:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+2026-07-14 09:18:00,778 - __main__ - INFO - 性能报告: '测试快函数' 执行 5 次 | 总耗时: 47.100 微秒 | 平均耗时: 9.420 微秒
